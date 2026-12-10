@@ -1,7 +1,7 @@
 {
-  "name": "Az izzó bőrönd",
-  "short_name": "Izzó bőrönd",
-  "description": "Első személyű, filmes felfedezős játék öt pályával.",
+  "name": "Szlimmy kalandjai",
+  "short_name": "Szlimmy",
+  "description": "Első személyű, filmes kalandjáték öt pályával.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
